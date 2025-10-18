@@ -35,7 +35,7 @@ class _CustomWidgetScoreBoardState extends State<CustomWidgetScoreBoard> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Text(widget.title),
+          Text(widget.title, style: Theme.of(context).textTheme.bodyMedium),
           SizedBox(height: 10),
           Text(
             'Score: $_count',
